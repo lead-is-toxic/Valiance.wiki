@@ -1,4 +1,4 @@
-<img align="center" height="150" src="https://github.com/user-attachments/assets/e0180736-82d0-4c66-b6a0-144b0a1d9c14">
+<img align="center" height="150" src="https://github.com/user-attachments/assets/eaca7872-3648-4b45-b171-dc47c7c1538e">
 
 Daggers are extremely close-ranged melee weapons that inflict a huge amount of damage in exchange for very high risk of getting hit due to reduced reach
 
@@ -8,7 +8,7 @@ Daggers have 5 more damage than their sword equivalents, and an attack speed of 
 
 ### Obtaining and Repairing
 ---
-<img align="right" height="200" src="https://github.com/user-attachments/assets/55280f9f-086d-41e9-8a54-3df3a70b507b">
+<img align="right" height="200" src="https://github.com/user-attachments/assets/77428bd7-4333-46bd-925f-fc6a9ef1885e">
 Daggers can be crafted with the shown recipe, with the material of choice in the place of iron.
 
 Iron daggers can be found in [[Big Dungeon]] vaults, and diamond daggers can be found in Big Dungeon and Trial Chamber vaults.

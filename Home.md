@@ -1,3 +1,1 @@
-![image](https://github.com/user-attachments/assets/42579a2c-9c4d-4e96-b273-0e190ca78316)
-
-Poop
+NOTICE: This wiki is being developed for the upcoming Valiance 1.5 update. If any information is false or outdated, please look at https://sites.google.com/view/leads-works/valiance until update release.

@@ -1,4 +1,4 @@
-<img align="right" height="300" src="https://github.com/user-attachments/assets/3f523aa1-0d03-45b3-b608-148f3e3c6b1d">
+<img align="right" height="300" src="https://github.com/user-attachments/assets/3e49af33-819a-4742-b569-ea0cbe0dd8a3">
 
 Bedazzle are tough amethyst elementals found deep underground in the Overworld, most often in the deepslate zone.
 

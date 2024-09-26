@@ -1,4 +1,4 @@
-<img align="center" height="150" src="https://github.com/user-attachments/assets/cff581b7-2004-446a-ad3e-3747f9bada17">
+<img align="center" height="150" src="https://github.com/user-attachments/assets/b696a927-3c63-4627-9174-18b05a0f4110">
 
 Lances are gimmick melee weapons made of copper which are specifically made for horseback combat.
 
@@ -8,7 +8,7 @@ Lances have a base attack damage of 6, an attack speed of 1.2, and an extra 1 bl
 
 ### Obtaining and Repairing
 ---
-<img align="right" height="200" src="https://github.com/user-attachments/assets/fc2645ba-5429-4408-8351-35db54b1ce0b">
+<img align="right" height="200" src="https://github.com/user-attachments/assets/ce4ec7ea-b860-403d-b703-33a4d26a57e3">
 Lances can be crafted with the shown recipe. They cannot be obtained anywhere else currently.
 
 Lances can be repaired using unoxidized copper blocks, including waxed copper blocks.

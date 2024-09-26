@@ -1,4 +1,4 @@
-<img align="right" height="300" src="https://github.com/user-attachments/assets/80575577-d391-40db-a92e-e09a9b9441e0">
+<img align="right" height="300" src="https://github.com/user-attachments/assets/a1bdfa82-ad26-4a89-8b2d-7de6969c326a">
 
 Jeepers are frightening creeper relatives found in deep caves, substantially more frequently in dripstone caves biomes.
 

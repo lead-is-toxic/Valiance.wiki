@@ -1,4 +1,4 @@
-<img align="center" height="150" src="https://github.com/user-attachments/assets/683c56b7-ed82-4531-956b-38b547b09ce8">
+<img align="center" height="150" src="https://github.com/user-attachments/assets/e28649e9-23ae-4123-ad96-4894a987bbb8">
 
 Greatswords are simple, decent damaging weapons that slightly slow the wielder down in combat
 
@@ -8,7 +8,7 @@ Greatswords have 2 more damage than their sword equivalents, and an attack speed
 
 ### Obtaining and Repairing
 ---
-<img align="right" height="200" src="https://github.com/user-attachments/assets/26f324c2-95a8-4252-9348-7093ff71b24d">
+<img align="right" height="200" src="https://github.com/user-attachments/assets/42495d24-225e-4138-99b5-2e03af7265df">
 Greatswords can be crafted with the shown recipe, with the material of choice in the place of iron.
 
 Iron greatswords can be found in [[Big Dungeon]] vaults and can be wielded by Zombies, and diamond greatswords can be found in Big Dungeon and Trial Chamber vaults.
