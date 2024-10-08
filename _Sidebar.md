@@ -1,8 +1,8 @@
-[[Weapons]]
----
-[[Mobs]]
----
-[[Blocks]]
----
-[[Mechanics]]
----
+# Navigation
+### [[Weapons]]
+
+### [[Mobs]]
+
+### [[Blocks]]
+
+### [[Mechanics]]
