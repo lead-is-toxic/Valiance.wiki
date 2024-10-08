@@ -1,4 +1,4 @@
-### [[Main Page|Home]]
+## [[Main Page|Home]]
 
 # Navigation
 ### [[Balancing]]
