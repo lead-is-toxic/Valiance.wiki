@@ -1,6 +1,6 @@
 ## [[Main Page|Home]]
 
-# Navigation
+## Navigation
 ### [[Balancing]]
 
 ### [[Items]]
