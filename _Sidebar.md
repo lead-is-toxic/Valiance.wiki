@@ -1,4 +1,8 @@
 # Navigation
+### [[Balancing]]
+
+### [[Items]]
+
 ### [[Weapons]]
 
 ### [[Mobs]]
