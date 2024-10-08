@@ -1,4 +1,8 @@
 [[Weapons]]
+---
 [[Mobs]]
+---
 [[Blocks]]
+---
 [[Mechanics]]
+---
