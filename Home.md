@@ -1,1 +1,15 @@
-NOTICE: This wiki is being developed for the upcoming Valiance 1.5 update. If any information is false or outdated, please look at https://sites.google.com/view/leads-works/valiance until update release.
+Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyle unlike _some_ packs which simply shake up stats. Some basic weapons can be crafted with standard materials similar to swords, while others are only found from trading or loot.
+
+### Monsters
+---
+[[Dagger]]
+
+[[Greatsword]]
+
+[[Spear]]
+
+[[Gauntlet]]
+
+[[Lance]]
+
+[[Katana]]
