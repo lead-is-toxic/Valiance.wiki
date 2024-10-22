@@ -8,8 +8,6 @@ Valiance adds various new items that are either not immediately categorized as w
 
 [[Archer Armor]]
 
-[[Ranger Armor]]
-
 [[Bedazzle Rod]]
 
 [[Gale Arrow]]
