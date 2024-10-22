@@ -1,4 +1,6 @@
-<img align="center" height="150" src="https://github.com/user-attachments/assets/b545ec5b-70e5-4159-9855-2863136f0ade">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b545ec5b-70e5-4159-9855-2863136f0ade" />
+</p>
 
 Spears are longed ranged melee weapons, able to reach targets further away than most weapons, while being slightly slower and weaker.
 
@@ -11,7 +13,7 @@ Greatswords have 1 less damage than their sword equivalents, and an attack speed
 <img align="right" height="200" src="https://github.com/user-attachments/assets/0d637386-8e95-4300-80cd-ba4a471ececc">
 Spears can be crafted with the shown recipe, with the material of choice in the place of iron.
 
-Iron spears can be found in [[Big Dungeon]] vaults, and diamond spears can be found in Big Dungeon and Trial Chamber vaults.
+Iron spears can be found in [[Cellar]] vaults, and diamond spears can be found in Cellar and Trial Chamber vaults.
 
 Spears can be repaired at an anvil using their base material, like any vanilla tool.
 

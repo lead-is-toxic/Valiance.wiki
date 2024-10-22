@@ -2,7 +2,7 @@
 
 Jeepers are frightening creeper relatives found in deep caves, substantially more frequently in dripstone caves biomes.
 
-### About
+### Stats and Behavior
 ---
 Jeepers have a max health of 22, making them only slightly tougher than creepers. They are partially blind and rather bumbling, meaning they may be confused if you sprint around them.
 
@@ -22,6 +22,7 @@ While their fuse is ticking, Jeepers will flash white and their eye and mouth ho
 - 3-4 Gunpowder
 - [[Jeeper Head|Mob Heads]] (When killed by Charged Creeper)
 - [[Music Disc (Jeeperwave)|Music Discs]] (When killed by Skeleton)
+- [[Summoning Horn]] (When killed by explosion)
 
 ### Trivia
 ---

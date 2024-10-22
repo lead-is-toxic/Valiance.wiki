@@ -1,4 +1,6 @@
-<img align="center" height="150" src="https://github.com/user-attachments/assets/eaca7872-3648-4b45-b171-dc47c7c1538e">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eaca7872-3648-4b45-b171-dc47c7c1538e" />
+</p>
 
 Daggers are extremely close-ranged melee weapons that inflict a huge amount of damage in exchange for very high risk of getting hit due to reduced reach
 
@@ -11,7 +13,7 @@ Daggers have 5 more damage than their sword equivalents, and an attack speed of 
 <img align="right" height="200" src="https://github.com/user-attachments/assets/77428bd7-4333-46bd-925f-fc6a9ef1885e">
 Daggers can be crafted with the shown recipe, with the material of choice in the place of iron.
 
-Iron daggers can be found in [[Big Dungeon]] vaults, and diamond daggers can be found in Big Dungeon and Trial Chamber vaults.
+Iron daggers can be found in [[Cellar]] vaults, and diamond daggers can be found in Cellar and Trial Chamber vaults.
 
 Daggers can be repaired at an anvil using their base material, like any vanilla tool.
 
@@ -19,6 +21,6 @@ As with all Valiance items, when upgraded with Netherite, daggers may seem to no
 
 ### Strategy
 ---
-Due to the great danger of facing [[armed mobs|Balancing Changes]] with a dagger, a build focused on the [[Protection|Balancing Changes]] enchantment is best for using daggers. At least 2 pieces of armor should be enchanted with Protection, to ensure melee attacks specifically are accounted for.
+Due to the great danger of facing [[armed mobs|Balancing]] with a dagger, a build focused on the [[Protection|Balancing]] enchantment is best for using daggers. At least 2 pieces of armor should be enchanted with Protection, to ensure melee attacks specifically are accounted for.
 
 Speed is also beneficial to dagger-based builds, to make backing out after an attack more consistent. A [[Totem of Irregularity]] focused on speed would likely be the optimal offhand item.

@@ -1,15 +1,9 @@
-Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyle unlike _some_ packs which simply shake up stats. Some basic weapons can be crafted with standard materials similar to swords, while others are only found from trading or loot.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0eef4817-c22d-4d66-92e5-dabc6e67d775" />
+</p>
 
-### Monsters
----
-[[Dagger]]
+Valiance is an in-depth revamp of Minecraft's combat done by adding to the variety of gear builds players can make, spicing up dull areas with new and interesting monsters, and adding new mechanics to encourage fighting in new and interesting ways and places.
 
-[[Greatsword]]
+Navigate to information you require using the sidebar. If you are unable to locate the page you are looking for, click the dropdown above the sidebar and use the search bar.
 
-[[Spear]]
-
-[[Gauntlet]]
-
-[[Lance]]
-
-[[Katana]]
+Thank you for doing your research and not spamming the Discord with stupid questions you could have found the answers to yourself.
