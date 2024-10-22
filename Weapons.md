@@ -17,3 +17,7 @@ Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyl
 [[Lance]]
 
 [[Katana]]
+
+[[Shortbow]]
+
+[[Longbow]]
