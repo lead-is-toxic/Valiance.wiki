@@ -2,11 +2,11 @@
   <img src="https://github.com/user-attachments/assets/5cc44528-5357-469d-bed0-d312a0f807ba" />
 </p>
 
-Ranger armor is a powerful upgrade to [[Archer armor]]. Instead of simply increasing existing stats, Ranger armor increases a different stat for each piece, as well as the increased strength of arrows.
+Ranger armor is a powerful upgrade to [[Archer armor]]. Instead of simply increasing existing stats, Ranger armor increases a different stat for each piece, as well as the increased strength of arrows. It is currently unused.
 
 ### Obtaining and Repairing
 ---
-Ranger armor is made by upgrading Archer armor using a Netherite ingot and Netherite Upgrade smithing template. And as with all Valiance items, when upgraded with Netherite, archer armor may seem to not be changed in the smithing table output, but will once entering the inventory. (This issue cannot currently be fixed but will be in the future.)
+Ranger armor is currently unobtainable.
 
 Ranger armor can be repaired using Netherite scrap.
 
