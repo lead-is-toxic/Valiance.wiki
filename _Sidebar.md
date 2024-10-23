@@ -11,6 +11,8 @@
 
 ### [[Blocks]]
 
+### [[Structures]]
+
 ### [[Enchantments]]
 
 ### [[Mechanics]]
