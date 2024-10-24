@@ -12,6 +12,8 @@ Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyl
 
 [[Spear]]
 
+[[Hammer]]
+
 [[Gauntlet]]
 
 [[Lance]]
