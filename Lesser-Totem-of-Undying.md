@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/5d29ef37-aee4-432d-a82d-f82cfb1ab42a" />
 </p>
 
-Lesser Totems of Undying are weaker variants of the standard Totem of Undying. They will save the player from one fatal blow when held, consuming the item. Unlike standard Totems of Undying, they do not provide any buffs to the player, making them much less powerful in combat situations.
+Lesser Totems of Undying are weaker variants of the standard Totem of Undying. They will save the player from one fatal blow when held, consuming the item. Unlike standard Totems of Undying, they do not provide any buffs to the player, making them much less powerful in combat situations. 
 
 ### Obtaining
 ---
