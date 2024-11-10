@@ -2,7 +2,7 @@ Curse of Deterioration is a curse applied to everything that can be enchanted, w
 
 ### Effects
 ---
-Curse of Deterioration causes items to lose 2 more durability when an affected item is used. This does not scale with things like shields which may lose more than 1 durability on use.
+Curse of Deterioration causes items to lose 2 more durability when an affected item is used. This does not scale with things like shields which may lose more than 1 durability on use. 
 
 ### Obtaining
 ---
