@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/dff5fb14-1551-4396-a054-565b0a0b9e63" />
 </p>
 
-Gale Arrows are unusual arrow variants that produce a wind burst when hitting a target or block. This burst is slightly stronger than the strength of two wind charges combined.
+Gale Arrows are unusual arrow variants that produce a wind burst when hitting a target or block. This burst is slightly stronger than the strength of two wind charges combined. 
 
 ### Obtaining
 ---
