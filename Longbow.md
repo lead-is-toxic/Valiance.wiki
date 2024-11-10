@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/72b87df7-6e4e-44b9-99ab-282d71e60e97" />
 </p>
 
-Longbows are a sniper variant of the bow that does more damage to far-off targets and less damage to closer targets.
+Longbows are a sniper variant of the bow that does more damage to far-off targets and less damage to closer targets. 
 
 ### Stats
 ---
