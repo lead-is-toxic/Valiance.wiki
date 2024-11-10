@@ -21,7 +21,7 @@ If you are having trouble finding the Vigilante, a Summoning Horn can spawn him 
 On spawning, the Vigilante will have a random set of trades, always having one from each category.
 | Item | Cost | Requirements | Category | Chance |
 | -------- | ------- | ------- | ------- | ------- |
-| [[Contract\|Bounties]] | [[Bedazzle Rods]] (2) | None | Contract | 100% |
+| [[Contract\|Bounties]] | [[Bedazzle Rods|Bedazzle Rod]] (2) | None | Contract | 100% |
 | [[Waiver\|Bounties]] | Blaze Rod (2) | Nether Discovered | Waiver | 100% |
 | Iron Ingot (8) | [[Ruby]] | None | Basic Goods | 20% |
 | Diamond (2) | [[Ruby]] | None | Basic Goods | 20% |
