@@ -19,5 +19,5 @@ Valiance greatly changes the way many vanilla features are balanced, to add more
 - Drowned wielding Tridents with the Channeling enchantment are able to benefit from its abilities
 - Protection enchantment no longer protects from damage types which have their own Protection variant
 - Power enchantment can now be applied to Crossbows
-- Quick Change enchantment is slightly less effective
+- Quick Change enchantment is slightly less effective 
 - Breach enchantment is substantially more effective
