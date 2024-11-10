@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/814d21b6-8145-4069-b9c8-5de7d2c3836e" />
 </p>
 
-Gauntlets are melee weapons that replicate the archaic combat system from Minecraft 1.8 and earlier.
+Gauntlets are melee weapons that replicate the archaic combat system from Minecraft 1.8 and earlier. 
 
 ### Stats
 ---
