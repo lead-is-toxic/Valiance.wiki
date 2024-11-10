@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/eaca7872-3648-4b45-b171-dc47c7c1538e" />
 </p>
 
-Daggers are extremely close-ranged melee weapons that inflict a huge amount of damage in exchange for very high risk of getting hit due to reduced reach
+Daggers are extremely close-ranged melee weapons that inflict a huge amount of damage in exchange for very high risk of getting hit due to reduced reach.
 
 ### Stats
 ---
