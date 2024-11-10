@@ -4,7 +4,7 @@ Guard is an enchantment applied to both shields and [[Gauntlets|Gauntlet]] that 
 ---
 Each level of Guard increases damage protection by 3, up to a maximum level of 3.
 
-Despite the [[Protection nerf|Balancing]], Guard does not account for damage types, making it crucial for overall tank builds.
+Despite the [[Protection nerf|Balancing]], Guard does not account for damage types, making it crucial for overall tank builds. 
 
 ### Obtaining
 ---
