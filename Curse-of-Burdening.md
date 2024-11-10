@@ -2,7 +2,7 @@ Curse of Burdening is a curse applied to armor which slows the wearer's movement
 
 ### Effects
 ---
-Curse of Burdening decreases movement speed by 5% when armor with it is worn. This stacks, meaning wearing multiple armor pieces with the curse will decrease movement speed further, up to 20% with a whole set with the curse. I do not think you would want that.
+Curse of Burdening decreases movement speed by 5% when armor with it is worn. This stacks, meaning wearing multiple armor pieces with the curse will decrease movement speed further, up to 20% with a whole set with the curse. I do not think you would want that. 
 
 ### Obtaining
 ---
