@@ -4,7 +4,7 @@
 
 Archer armor is an unusual armor set that trades defense for increased strength of arrows.
 
-### Obtaining and Repairing
+### Obtaining and Repairing 
 ---
 <img align="right" height="400" src="https://github.com/user-attachments/assets/35720b07-bfe1-454f-86c0-2e08400fcedd">
 
