@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/8f49a6c4-c884-4c12-a6c6-889a9bde687c" />
 </p>
 
-Valiance adds two new music discs, being Jeeperwave and... another one.
+Valiance adds two new music discs, being Jeeperwave and... another one. 
 
 # Obtaining
 ---
