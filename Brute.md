@@ -4,7 +4,7 @@ Brutes are somewhat uncommon, larger variants of Zombies, Drowned, and Husks. Th
 
 ### Stats and Behavior
 ---
-Brutes have a baffling 80 health, making them nearly as tough as an Iron Golem. They are faster than zombies and are nearly immune to knockback. Their damage is slightly stronger than that of their base equivalents.
+Brutes have a baffling 80 health, making them nearly as tough as an Iron Golem. They are faster than zombies and are nearly immune to knockback. Their damage is slightly stronger than that of their base equivalents. 
 
 Brutes may rarely spawn wearing a [[Gauntlet]], which they have a chance of dropping. This only slightly increases their damage.
 
