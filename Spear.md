@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/b545ec5b-70e5-4159-9855-2863136f0ade" />
 </p>
 
-Spears are longed ranged melee weapons, able to reach targets further away than most weapons, while being slightly slower and weaker.
+Spears are longed ranged melee weapons, able to reach targets further away than most weapons, while being slightly slower and weaker. 
 
 ### Stats
 ---
