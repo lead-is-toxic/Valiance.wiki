@@ -1,6 +1,6 @@
 <img align="right" height="300" src="https://github.com/user-attachments/assets/3e49af33-819a-4742-b569-ea0cbe0dd8a3">
 
-Bedazzle are tough amethyst elementals visually similar to Blazes and Breezes. They are found deep underground in the Overworld, most often in the deepslate zone.
+Bedazzle are tough amethyst elementals visually similar to Blazes and Breezes. They are found deep underground in the Overworld, most often in the deepslate zone. 
 
 ### Stats and Behavior
 ---
