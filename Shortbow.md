@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/eb202b48-a1a7-4306-80bc-d9b97d5400ac" />
 </p>
 
-Shortbows are a short-ranged variant of the bow that does more damage to close targets and less damage to far away targets.
+Shortbows are a short-ranged variant of the bow that does more damage to close targets and less damage to far away targets. 
 
 ### Stats
 ---
