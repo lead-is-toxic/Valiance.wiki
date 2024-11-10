@@ -11,4 +11,4 @@ Vigilant is a standard enchantment, meaning it can be applied through the use of
 ### Trivia
 ---
 - In case it was not obvious enough, the Vigilant enchantment refers to the [[Vigilante]].
-  - Additionally, despite being an Illager himself, the Vigilante is not affected by the enchantment's effects, by design.
+  - Additionally, despite being an Illager himself, the Vigilante is not affected by the enchantment's effects, by design. 
