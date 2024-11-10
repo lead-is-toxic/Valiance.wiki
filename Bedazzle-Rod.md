@@ -4,4 +4,4 @@
 
 Bedazzle Rods are items dropped by [[Bedazzle]] which can be traded to the [[Vigilante]] in exchange for [[Contracts|Bounties]].
 
-More uses are planned in the future.
+More uses are planned in the future. 
