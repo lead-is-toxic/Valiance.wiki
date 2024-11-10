@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/5abd3ea8-1509-4ecd-8691-eac450cff0d5" />
 </p>
 
-Katanas are rare and powerful weapons that increase in damage the longer they are used consecutively.
+Katanas are rare and powerful weapons that increase in damage the longer they are used consecutively. 
 
 ### Stats
 ---
