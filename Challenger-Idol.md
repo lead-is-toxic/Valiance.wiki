@@ -6,7 +6,7 @@ The Challenger Idol is a giant, towering statue resembling a Creeper with a swor
 ---
 A single bound Challenger Idol can be found in the foyer of a trial chamber, in front of the fountain. It is placed on a pedestal of oxidized copper, with three locks. Each lock requires an ominous trial key to open, and all three must be unlocked in order for the Challenger Idol to become unbound. While bound, attempting to destroy the Challenger Idol will result in an electric shock affecting nearby players.
 
-Once unbound, the Challenger Idol can be mined using a pickaxe and taken elsewhere.
+Once unbound, the Challenger Idol can be mined using a pickaxe and taken elsewhere. 
 
 ### Effects
 ---
