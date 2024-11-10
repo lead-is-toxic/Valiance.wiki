@@ -8,7 +8,7 @@ Cellars do not replace monster rooms, but generate alongside them. They are nota
 
 ### Structure
 ---
-Cellars consist of 3 parts, being the hall, spawner room, and vault room. All three rooms will contain wall decorations which can vary wildly, sometimes only including shelves or decorated pots, but rarely containing more interesting blocks like crafters, blast furnaces, and extremely rarely, a damaged anvil.
+Cellars consist of 3 parts, being the hall, spawner room, and vault room. All three rooms will contain wall decorations which can vary wildly, sometimes only including shelves or decorated pots, but rarely containing more interesting blocks like crafters, blast furnaces, and extremely rarely, a damaged anvil. 
 
 A cellar's vault will have one of three loot tables, indicated by the banner hung above the vault. A sword banner indicates the "weapons" loot table, a diamond banner indicates the "resources" loot table, and an apple banner indicates the "food" loot table.
 
