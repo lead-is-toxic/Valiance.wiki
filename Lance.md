@@ -6,7 +6,7 @@ Lances are gimmick melee weapons made of copper which are specifically made for 
 
 ### Stats
 ---
-Lances have a base attack damage of 6, an attack speed of 1.2, and an extra 1 block of reach. This makes them similar to a diamond spear, albeit slower and with less range. While riding any vanilla mountable mob, lances gain a massive 10 attack damage, totaling to 16.
+Lances have a base attack damage of 6, an attack speed of 1.2, and an extra 1 block of reach. This makes them similar to a diamond spear, albeit slower and with less range. While riding any vanilla mountable mob, lances gain a massive 10 attack damage, totaling to 16. 
 
 ### Oxidizing
 ---
