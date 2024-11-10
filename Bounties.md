@@ -9,7 +9,7 @@ Bounties are a core game mechanic in Valiance that are used to obtain [[Rubies|R
 Bounties can be started using either a Contract or Waiver, which will start a bounty for the Overworld and Nether respectively. They are obtained by trading either 2 [[Bedazzle Rods|Bedazzle Rod]] or 2 Blaze Rods to the Vigilante.
 
 Once activated, a widget will appear next to the player's hotbar showing the target mob, the current kill count, and target kill count. Once the specified number of mobs have been slain, the bounty will end and the player will be rewarded with Rubies.
-
+ 
 If you are not happy with the bounty you have been given, you can skip it by using another bounty item and holding sneak and right clicking.
 
 ### Trades
