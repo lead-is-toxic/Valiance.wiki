@@ -6,4 +6,4 @@ Valiance is an in-depth revamp of Minecraft's combat done by adding to the varie
 
 Navigate to information you require using the sidebar. If you are unable to locate the page you are looking for, click the dropdown above the sidebar and use the search bar.
 
-Thank you for doing your research and not spamming the Discord with stupid questions you could have found the answers to yourself.
+Thank you for doing your research and not spamming the Discord with stupid questions you could have found the answers to yourself. 
