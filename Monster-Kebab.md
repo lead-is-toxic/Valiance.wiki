@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/d3e0262c-8c3b-442c-bb4e-bd9891910af3" />
 </p>
 
-Monster Kebabs are a cheap food item made from a combination of select monster drops.
+Monster Kebabs are a cheap food item made from a combination of select monster drops. 
 
 ### Stats
 ---
