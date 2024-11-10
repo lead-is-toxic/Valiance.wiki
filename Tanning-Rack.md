@@ -1,6 +1,6 @@
 <img align="right" height="250" src="https://github.com/user-attachments/assets/103cfe78-a62d-4d41-9656-0528560844d5">
 
-Tanning Racks are utility blocks used to transform rotten flesh into leather.
+Tanning Racks are utility blocks used to transform rotten flesh into leather. 
 
 ### Obtaining
 ---
