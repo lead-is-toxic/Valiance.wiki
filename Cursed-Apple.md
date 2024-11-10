@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/604e1816-f80c-47e8-92f0-a0550af586c2" />
 </p>
 
-Cursed apples (called "Probably Not Cursed Apple" ingame) are an unusual food item that acts as a sort of parallel to golden apples.
+Cursed apples (called "Probably Not Cursed Apple" ingame) are an unusual food item that acts as a sort of parallel to golden apples. 
 
 ### Effects
 ---
