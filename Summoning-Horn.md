@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/efc02388-76a9-468d-9fa2-dd68a41ba5d7" />
 </p>
 
-Summoning Horns are special instruments similar to goat horns. They can be used to summon the [[Vigilante]] on demand if his spawning cooldown is at least half finished.
+Summoning Horns are special instruments similar to goat horns. They can be used to summon the [[Vigilante]] on demand if his spawning cooldown is at least half finished. 
 
 ### Variants
 ---
