@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/125f0767-389c-4d2d-88f1-d714c280cd3d" />
 </p>
 
-Totems of Irregularity are specialty artifacts that modify the player's stats while held in the offhand. They resemble spiders in design, and come in 6 different variants, each with a different eye color.
+Totems of Irregularity are specialty artifacts that modify the player's stats while held in the offhand. They resemble spiders in design, and come in 6 different variants, each with a different eye color. 
 
 ### Stats
 ---
