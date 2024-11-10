@@ -6,7 +6,7 @@ The Undead Knight is a powerful miniboss version of the [[Brute]], spawning very
 ---
 Undead Knights have similar base stats to standard Brutes, with the main differences being 20 extra health totaling to 100, 20 armor points, and their insanely high 10 attack damage.
 
-While the Undead Knight is alive, the horse it rides will be invincible, indicated with purple particles of the Resistance effect. Once the knight is defeated, the zombie horse will act like normal.
+While the Undead Knight is alive, the horse it rides will be invincible, indicated with purple particles of the Resistance effect. Once the knight is defeated, the zombie horse will act like normal. 
 
 ### Drops
 ---
