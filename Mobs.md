@@ -11,7 +11,7 @@ Valiance adds new mobs, hostile and surprisingly also passive. It also makes add
 [[Undead Knight]]
 
 ### Passive Mobs
----
+--- 
 [[Vigilante]]
 
 [[New Wolf Types]]
