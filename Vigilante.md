@@ -4,7 +4,7 @@ The Vigilante is a passive traveling Illager that trades [[Bounties]] and variou
 
 ### About
 ---
-The Vigilante is the only source of [[Bounty|Bounties]] items, being the Contract and Waiver obtained by trading with him. He is not attacked by hostile monsters. He drops nothing.
+The Vigilante is the only source of [[Bounty|Bounties]] items, being the Contract and Waiver obtained by trading with him. He is not attacked by hostile monsters. He drops nothing. 
 
 ### Spawning
 ---
