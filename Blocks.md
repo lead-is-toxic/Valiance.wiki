@@ -4,4 +4,4 @@ Valiance adds a couple new blocks with new functions, which are not always comba
 ---
 [[Tanning Rack]]
 
-[[Challenger Idol]]
+[[Challenger Idol]] 
