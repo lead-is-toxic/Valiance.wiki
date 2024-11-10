@@ -5,7 +5,7 @@ Valiance adds new enchantments, including treasure enchantments and curses. Foun
 [[Vigilant]]
 
 [[Butcher]]
-
+ 
 [[Guard]]
 
 ### Curses
