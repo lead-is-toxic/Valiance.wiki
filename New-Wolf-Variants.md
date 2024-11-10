@@ -1,6 +1,6 @@
 <img align="right" height="200" src="https://github.com/user-attachments/assets/d2ea41ed-7771-497d-bf48-3e50177e8cd6">
 
-Valiance adds new wolf variants, also allowing wolves to spawn in more biomes.
+Valiance adds new wolf variants, also allowing wolves to spawn in more biomes. 
 
 ### About
 ---
