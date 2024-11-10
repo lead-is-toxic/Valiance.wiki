@@ -18,7 +18,7 @@ While their fuse is ticking, Jeepers will flash white and their eye and mouth ho
 
 ### Drops
 ---
-- 10 Experience Points
+- 10 Experience Points 
 - 3-4 Gunpowder
 - [[Jeeper Head|Mob Heads]] (When killed by Charged Creeper)
 - [[Music Disc (Jeeperwave)|Music Discs]] (When killed by Skeleton)
