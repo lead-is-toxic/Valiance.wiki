@@ -8,7 +8,7 @@ This set is comprised of the Copper Sword, Amethyst Dagger, Obsidian Greatsword,
 
 ### Stats
 ---
-All mineral weapons have stats the same as their Netherite counterparts, including durability and immunity to being destroyed by fire. They are completely cosmetic.
+All mineral weapons have stats the same as their Netherite counterparts, including durability and immunity to being destroyed by fire. They are completely cosmetic. 
 
 ### Obtaining and Repairing
 ---
