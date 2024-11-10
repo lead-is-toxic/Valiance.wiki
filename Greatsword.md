@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/e28649e9-23ae-4123-ad96-4894a987bbb8" />
 </p>
 
-Greatswords are simple, decent damaging weapons that slightly slow the wielder down in combat
+Greatswords are simple, decent damaging weapons that slightly slow the wielder down in combat.
 
 ### Stats
 ---
