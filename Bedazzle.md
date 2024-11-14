@@ -19,9 +19,9 @@ The spike attack rocks the ground below, causing multiple amethyst stalagmites t
 ### Drops
 ---
 - 10 Experience Points
-- 1-2 [[Bedazzle Rods]]
+- 1-2 [[Bedazzle Rods|Bedazzle Rod]]
 - [[Bedazzle Head|Mob Heads]] (When killed by Charged Creeper)
-- Random [[Mineral Weapon]] (Extraordinarily rare)
+- Random [[Mineral Weapon|Mineral Weapons]] (Extraordinarily rare)
 
 ### Trivia
 ---
