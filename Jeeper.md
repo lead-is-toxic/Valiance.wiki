@@ -26,5 +26,5 @@ While their fuse is ticking, Jeepers will flash white and their eye and mouth ho
 
 ### Trivia
 ---
-- Jeepers originally had a low chance of dropping [[Cursed Apples]], previously being the only source of them.
+- Jeepers originally had a low chance of dropping [[Cursed Apples|Cursed Apple]], previously being the only source of them.
 - Jeepers lodge themselves in cave ceilings with a biological mechanism similar to rocket propulsion, through an organ called a "pseudo-anus".
