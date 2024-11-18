@@ -20,7 +20,7 @@ On spawning, the Vigilante will have a random set of trades, always having one f
 | Zombies (Or variants) | 30 | 3 | Contract |
 | Spiders (Or variants) | 20 | 3 | Contract |
 | Skeletons (Or variants) | 20 | 3 | Contract |
-| Creepers (Or [[Jeepers|Jeeper]]) | 20 | 3 | Contract |
+| Creepers (Or [[Jeepers\|Jeeper]]) | 20 | 3 | Contract |
 | Endermen | 10 | 3 | Contract |
 | Illagers | 15 | 3 | Contract |
 | Witches | 2 | 4 | Contract |
