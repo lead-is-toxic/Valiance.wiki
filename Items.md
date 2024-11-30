@@ -1,6 +1,6 @@
 Valiance adds various new items that are either not immediately categorized as weapons or are not made for use in combat at all.
 
-### List of Items
+### List of Items 
 ---
 [[Commanding Rod]]
 
