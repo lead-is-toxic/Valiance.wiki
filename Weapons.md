@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bccf40e9-0080-42e2-b7bf-3e0894d082ff" />
+  <img src="https://github.com/user-attachments/assets/291c2fed-3a19-4474-9db5-8166e13671eb" />
 </p>
 
 Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyle unlike _some_ packs which simply shake up stats. Some basic weapons can be crafted with standard materials similar to swords, while others are only found from trading or loot.
@@ -12,14 +12,14 @@ Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyl
 
 [[Spear]]
 
-[[Hammer]]
-
 [[Gauntlet]]
 
-[[Lance]]
+[[Copper Lance]]
 
-[[Katana]]
+[[Molten Katana]]
 
 [[Shortbow]]
 
 [[Longbow]]
+
+[[Repugnant Sickle]]

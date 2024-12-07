@@ -17,4 +17,4 @@ The "Justice" and "Grief" Summoning Horns have a 20% chance of being traded by t
 ### Trivia
 ---
 - The sounds Summoning Horns play are taken from the unused vanilla [Copper Horn](https://minecraft.wiki/w/Copper_Horn).
-- The "Century" melody was originally named "Century", and was renamed as to not be confused with the Sentry armor trim.
+- The "Century" melody was originally named "Sentry", and was renamed as to not be confused with the Sentry armor trim.

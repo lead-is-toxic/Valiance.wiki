@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/47b0aeeb-c02b-46e4-8bb5-a40174c0e359" />
+  <img src="https://github.com/user-attachments/assets/894805f5-ad15-4a77-8c0a-ab4226fc5149" />
 </p>
 
 The mineral weapons are a set of extraordinarily rare high-tier weapons with unique designs reflecting various minerals that cannot be crafted into basic weapons.

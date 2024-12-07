@@ -16,6 +16,8 @@ Valiance adds various new items that are either not immediately categorized as w
 
 [[Monster Kebab]]
 
+[[Pumpkin Stew]]
+
 [[Music Discs]]
 
 [[Ruby]]
@@ -23,3 +25,5 @@ Valiance adds various new items that are either not immediately categorized as w
 [[Summoning Horn]]
 
 [[Totem of Irregularity]]
+
+[[Moondial]]
