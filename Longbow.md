@@ -6,7 +6,7 @@ Longbows are a sniper variant of the bow that does more damage to far-off target
 
 ### Stats
 ---
-Longbows have an extra 4 arrow strength to targets within 20 blocks from the shooter, and have 1 less arrow strength to targets further than 20 blocks away from the shooter.
+Longbows have an extra 4 arrow strength to targets further than 20 blocks from the shooter, and have 1 less arrow strength to targets within 20 blocks away from the shooter.
 
 Arrow damage is based on bow charge, and it scales massively. To put this into perspective, the Power V enchantment increases arrow strength by 2.5, making a long-ranged attack with a longbow equivalent to Power **_VIII_**, while also stacking with Power and [[Archer|Archer armor]] and [[Ranger armor]] damage bonuses.
 
