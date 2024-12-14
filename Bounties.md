@@ -12,9 +12,8 @@ Once activated, a widget will appear next to the player's hotbar showing the tar
  
 If you are not happy with the bounty you have been given, you can skip it by using another bounty item and holding sneak and right clicking.
 
-### Trades
+### Bounties
 ---
-On spawning, the Vigilante will have a random set of trades, always having one from each category.
 | Mob | Kills | Reward (Rubies) | Type |
 | -------- | ------- | ------- | ------- |
 | Zombies (Or variants) | 30 | 3 | Contract |
