@@ -18,15 +18,6 @@ Howlagers have a max health stat of 60, and a base armor stat of 5. They are ext
 
 Howlagers also possess the ability to disable shields similar to a player or mob wielding an axe.
 
-### Attacks
----
-Bedazzle have 2 attacks, using the most effective one depending on how close the player is.
-
-The shard attack unleashes a volley of 3 amethyst shard projectiles, which will swiftly move in a straight line directly towards the target, dealing 4 base damage on hit.
-![Howlager]()
-
-The spike attack rocks the ground below, causing multiple amethyst stalagmites to drill from the ground in a line, similar the Evoker's fang attack. These spikes deal 5 base damage on hit.
-
 ### Drops
 ---
 - [[Moondial]] (When transformed from Vigilante)
