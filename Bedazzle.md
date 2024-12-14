@@ -4,7 +4,7 @@ Bedazzle are tough amethyst elementals visually similar to Blazes and Breezes. T
 
 ### Stats and Behavior
 ---
-Bedazzle have a max health stat of 20, similarly to most common hostile mobs. They will swiftly move around the player, keeping a sharp eye on your movements. Unlike other elementals, Bedazzle are able to move while attacking, often strafing similar to Skeletons and moving irratically to confuse the player.
+Bedazzle have a max health stat of 20, similarly to most common hostile mobs. They will swiftly move around the player, keeping a sharp eye on your movements. Unlike other elementals, Bedazzle are able to move while attacking, often strafing similar to Skeletons and moving erratically to confuse the player.
 
 Bedazzle hover slightly above the ground and are therefor immune to fall damage, and will fall slightly slower than most mobs.
 
