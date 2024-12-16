@@ -27,3 +27,5 @@ Valiance adds various new items that are either not immediately categorized as w
 [[Totem of Irregularity]]
 
 [[Moondial]]
+
+[[Enchanted Horse Flute]]
