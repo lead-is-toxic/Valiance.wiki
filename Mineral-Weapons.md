@@ -12,7 +12,7 @@ All mineral weapons have stats the same as their Netherite counterparts, includi
 
 ### Obtaining and Repairing
 ---
-Mineral weapons are all exclusively dropped by [[Bedazzle] with a 1% chance. The drop chance is not affected by the Looting enchantment.
+Mineral weapons are all exclusively dropped by [[Bedazzle]] with a 1% chance. The drop chance is not affected by the Looting enchantment.
 
 Since the mineral weapons are all on the same level as Netherite equipment, they are repaired using Netherite ingots. This also balances out the fact that they can give you an advantage of a whopping 1 damage if obtained earlygame by sheer dumb luck.
 
