@@ -4,7 +4,7 @@
 
 The mineral weapons are a set of extraordinarily rare high-tier weapons with unique designs reflecting various minerals that cannot be crafted into basic weapons.
 
-This set is comprised of the Copper Sword, Amethyst Dagger, Obsidian Greatsword, Dripstone Spear, and [[Ruby]] Hammer.
+This set is comprised of the Copper Sword, Amethyst Dagger, Obsidian Greatsword, Dripstone Spear.
 
 ### Stats
 ---
@@ -18,5 +18,5 @@ Since the mineral weapons are all on the same level as Netherite equipment, they
 
 ### Trivia
 ---
-- The Ruby Hammer was added one update before Rubies were added to Valiance, making intentionally teasing the upcoming [[Bounty]] reward. Unfortunately, no one played Valiance back then, and no one put it together.
+- The Ruby Hammer was added one update before Rubies were added to Valiance, making intentionally teasing the upcoming [[Bounty]] reward. Unfortunately, no one played Valiance back then, and no one put it together. Also, hammers are not in the pack anymore. So that is not helping.
 - Contrary to popular belief, I am not going to add a mob for every mineral included in the mineral weapon set. [[Jeepers|Jeeper]] will never drop Dripstone Spears and you can stop suggesting that because it is never going to happen.
