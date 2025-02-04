@@ -23,3 +23,5 @@ Valiance, evidently, adds quite a lot of new weapons. Each brings a new playstyl
 [[Longbow]]
 
 [[Repugnant Sickle]]
+
+[[Mineral Weapons]]
