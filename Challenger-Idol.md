@@ -23,7 +23,7 @@ While an unbound Challenger Idol is placed in the world, various effects will ta
   - These Drowned are more likely to wield Tridents, which during thunderstorms may be enchanted with [[Channeling|Balancing]].
 - Charged Creepers may spawn naturally during thunderstorms.
 - Various mobs may spawn one random effect from a set list, being Speed II, Strength II, Resistance II, Infested, or Oozing.
-- [[Undead Knights|Undead Knight]] will be able to spawn, but very rarely.
+- [[Gallants|Gallant]] will be able to spawn, but very rarely.
 
 ### Trivia
 ---
