@@ -6,7 +6,7 @@ Spears are longed ranged melee weapons, able to reach targets further away than 
 
 ### Stats
 ---
-Greatswords have 1 less damage than their sword equivalents, and an attack speed of 1.4, making them slightly slower than swords. Most notably, they have an additional 1.5 reach, making them a much safer weapon option, even if not very effective
+Spears have 1 less damage than their sword equivalents, and an attack speed of 1.4, making them slightly slower than swords. Most notably, they have an additional 1.5 reach, making them a much safer weapon option, even if not very effective
 
 ### Obtaining and Repairing
 ---
